@@ -115,7 +115,7 @@ Returns an overall medal of a country with code `country_code` along with sports
 	individual_sports: [
 		{
 			sport_id: 1,
-                        sport_name: "Atheletics"
+                        sport_name: "Atheletics",
 			gold: 10,
 			silver: 10,
 			bronze: 10,
@@ -148,10 +148,10 @@ Returns an overall medal of a sport with id `sport_id` along with countries.
 	individual_countries: [
 		{
 			country_code: "FR",
-                        country_name: "France"
+                        country_name: "France",
 			gold: 10,
 			silver: 10,
-			bronze: 10
+			bronze: 10,
 			sub_sports: [
                         	{
 					sub_id: 1,
@@ -176,14 +176,14 @@ Returns an overall medal of a sport type with id `type_id` along with countries.
 	sport: :sport_id,
 	sport_name: "Atheletics",
 	sub_sport_id: :type_id,
-	sub_sport_name: "100m Men"
+	sub_sport_name: "100m Men",
 	gold: 1,
 	silver: 2,
 	bronze: 1,
 	individual_countries: [
 		{
 			country_code: "FR",
-                        country_name: "France"
+                        country_name: "France",
 			gold: 1,
 			silver: 0,
 			bronze: 1
