@@ -269,8 +269,8 @@ Requires an `application/json` body with a single key `audience`, with the follo
 |Key|Type|Requires?|Description|
 |:--|:--|:-:|:--|
 |`id`|`string`|✅|ID of audience (use for updating)|
-|`country`|`string`|✅|ISO-3166 Alpha-2 code of country|
-|`sport_ids`|`list` of `number`|✅|ID(s) of sport associated with an audient|
+|`country_code`|`string`|✅|ISO-3166 Alpha-2 code of country|
+|`sport_id`|`list` of `number`|✅|ID(s) of sport associated with an audient|
 |`gender`|`string Enum` of [`M`, `F`, `N`]|✅|Gender of audient|
 |`age`|`number`|✅|Age of audient|
 
@@ -281,15 +281,15 @@ Example:
     audience: [
         {
 	    id: "12389481923",
-            country: "FR",
-            sport_ids: [ 1, 2, 3 ],
+            country_code: "FR",
+            sport_id: [ 1, 2, 3 ],
             gender: "M",
             age: 30
         },
         {
 	    id: "45934397285",
-            country: "TH",
-            sport_ids: [ 11, 12 ],
+            country_code: "TH",
+            sport_id: [ 11, 12 ],
             gender: "F",
             age: 24
         },
